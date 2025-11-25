@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #e3f2fd;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+.contenedor {
+    width: 450px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.15);
+}
+
+h1 {
+    text-align: center;
+    background: #bbdefb;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+}
+
+.nav button {
+    flex: 1;
+    padding: 8px;
+    border: none;
+    cursor: pointer;
+    background: #e0e0e0;
+    margin-right: 4px;
+}
+
+.nav button.activo {
+    background: #1e88e5;
+    color: white;
+}
+
+.seccion {
+    margin-top: 20px;
+}
+
+.oculto {
+    display: none;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 15px 0;
+}
+
+.btnGuardar {
+    width: 100%;
+    padding: 10px;
+    background: #6200ea;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btnEliminar {
+    width: 100%;
+    padding: 10px;
+    background: #e53935;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+thead {
+    background: #1e88e5;
+    color: white;
+}
+
+th, td {
+    padding: 8px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+tbody tr:hover {
+    background: #e3f2fd;
+}
